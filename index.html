@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📚 Library Manager</h1>
+
+    <!-- Book List -->
+    <section class="library-section">
+      <h2>Books in Library</h2>
+      <ul id="bookList"></ul>
+    </section>
+
+    <!-- Filter by Author -->
+    <section class="filter-section">
+      <h2>Find Books by Author</h2>
+      <input type="text" id="authorInput" placeholder="Enter author name">
+      <button id="filterBtn">Search</button>
+      <ul id="authorBooks"></ul>
+    </section>
+
+    <!-- Total Pages -->
+    <section class="pages-section">
+      <h2>Total Pages in Library</h2>
+      <p id="totalPages">0</p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
