@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Book Organiser</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>📚 Book Organiser</h1>
+      <p class="subtitle">Manage your collection — view, filter, and add books (JS hooks included).</p>
+    </header>
+
+    <!-- Book list -->
+    <section class="card" aria-labelledby="all-books-heading">
+      <div class="card-head">
+        <h2 id="all-books-heading">All Books</h2>
+        <div class="meta">Total: <span id="totalBooks">0</span></div>
+      </div>
+      <ul id="bookList" class="list"></ul>
+    </section>
+
+    <!-- Filter by author -->
+    <section class="card" aria-labelledby="filter-heading">
+      <h2 id="filter-heading">Filter by author</h2>
+      <div class="controls">
+        <input id="authorInput" type="text" placeholder="Enter author name (e.g. James Clear)" />
+        <button id="filterBtn" class="btn">Search</button>
+        <button id="clearFilterBtn" class="btn secondary">Clear</button>
+      </div>
+      <ul id="authorBooks" class="list muted"></ul>
+    </section>
+
+    <!-- Add book form -->
+    <section class="card" aria-labelledby="add-heading">
+      <h2 id="add-heading">Add a book</h2>
+      <form id="addBookForm" class="form" onsubmit="return false;">
+        <label>
+          Title
+          <input id="titleInput" type="text" required placeholder="Book title" />
+        </label>
+        <label>
+          Author name
+          <input id="authorNameInput" type="text" required placeholder="Author name" />
+        </label>
+        <label>
+          Release year
+          <input id="releaseYearInput" type="number" required min="0" placeholder="2020" />
+        </label>
+        <div class="form-actions">
+          <button id="addBtn" class="btn primary">Add book</button>
+          <button id="resetBtn" type="reset" class="btn secondary">Reset</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Total Pages -->
+    <section class="card small" aria-labelledby="pages-heading">
+      <h2 id="pages-heading">Total Pages (optional)</h2>
+      <p id="totalPages">—</p>
+    </section>
+
+    <footer class="footer">
+      <small>Built for your library manager project — connect a script.js to make it interactive.</small>
+    </footer>
+  </main>
+</body>
+</html>
